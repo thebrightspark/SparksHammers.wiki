@@ -9,6 +9,7 @@ Hammers are items like pickaxes except they mine out a 3x3 area around the block
 * Diamond Hammer
 
 ###Other hammers:
-* Mini Hammer
-* Giant Hammer
-* Mjolnir
+* [Mini Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Mini-Hammer)
+* [Giant Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Giant-Hammer)
+* [Nether Star Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Nether-Star-Hammer)
+* [Mjolnir](https://github.com/thebrightspark/SparksHammers/wiki/Mjolnir)
