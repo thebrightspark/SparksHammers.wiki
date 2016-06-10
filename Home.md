@@ -2,9 +2,9 @@
 
 This is where I will do my best to explain everything that my mod has to offer! Follow the links below for information on all aspects of the mod.
 
-* Regular Hammers
-* Excavators
-* Mini Hammer
-* Giant Hammer
-* Nether Star Hammer
-* Mjolnir
+* [Regular Hammers](https://github.com/thebrightspark/SparksHammers/wiki/Regular-Hammers)
+* [Regular Excavators](https://github.com/thebrightspark/SparksHammers/wiki/Regular-Excavators)
+* [Mini Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Mini-Hammer)
+* [Giant Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Giant-Hammer)
+* [Nether Star Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Nether-Star-Hammer)
+* [Mjolnir](https://github.com/thebrightspark/SparksHammers/wiki/Mjolnir)
