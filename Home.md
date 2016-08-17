@@ -11,4 +11,4 @@ This is where I will do my best to explain everything that my mod has to offer! 
 * [Mjolnir](https://github.com/thebrightspark/SparksHammers/wiki/Mjolnir)
 
 ###Blocks:
-* [Hammer Crafting Tablehttps](://github.com/thebrightspark/SparksHammers/wiki/Hammer-Crafting-Table)
+* [Hammer Crafting Table](https://github.com/thebrightspark/SparksHammers/wiki/Hammer-Crafting-Table)
