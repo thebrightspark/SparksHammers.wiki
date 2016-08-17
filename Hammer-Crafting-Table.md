@@ -1,0 +1,3 @@
+This new crafting table will allow you to build hammers and excavators much better, more sophisticated and possibly even larger than the normal crafting table. You've managed so far to use wood for your first hammer, but now you can unlock the possibilities of even crafting using diamonds or nether stars...
+
+![Hammer Crafting Table](http://i.imgur.com/9mCmkoP.png)
