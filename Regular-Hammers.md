@@ -7,6 +7,7 @@ Hammers are items like pickaxes except they mine out a 3x3 area around the block
 * Iron Hammer
 * Gold Hammer
 * Diamond Hammer
+![Diamond Hammer](http://imgur.com/QPf05XG)
 
 ###Other hammers:
 * [Mini Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Mini-Hammer)
