@@ -10,7 +10,7 @@ Here's all the different material properties you can add, and what they mean:
 * **Efficiency**: The mining speed of the tools. Vanilla pickaxes: Wood is 2, Stone is 4, Iron is 6, Diamond is 8 and Gold is 12. (default = 1)
 * **AttackDamage**: The damage the tools will deal when hitting an entity. (default = 2)
 * **Enchantability**: The enchantability of the tools. Vanilla pickaxes: Wood is 15, Stone is 5, Iron is 14, Diamond is 10 and Gold is 22. (default = 0)
-* **TextureColour**: The colour to overlay on the grey-scale hammer head texture.
+* **TextureColour**: The colour to overlay on the grey-scale hammer head texture. (from v1.6.4+ this can be a hexadecimal colour prefixed with "0x")
 * **DependantOreDic**: An ore dictionary name of the material used in the tool head part of the crafting recipe.
 * **DependantStackId**: A specific string item ID to use as the tool head part of the crafting recipe.
 * **DependantStackMeta**: A specific integer item meta data to use alongside the DependantStackId to define a meta data for that item.
