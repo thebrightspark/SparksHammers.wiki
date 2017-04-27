@@ -1,8 +1,8 @@
-#Welcome to the Sparks Hammers Wiki!
+# Welcome to the Sparks Hammers Wiki!
 
 This is where I will do my best to explain everything that my mod has to offer! Follow the links below for information on all aspects of the mod.
 
-###Items:
+### Items:
 * [Regular Hammers](https://github.com/thebrightspark/SparksHammers/wiki/Regular-Hammers)
 * [Regular Excavators](https://github.com/thebrightspark/SparksHammers/wiki/Regular-Excavators)
 * [Mini Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Mini-Hammer)
@@ -11,8 +11,8 @@ This is where I will do my best to explain everything that my mod has to offer! 
 * [Mjolnir](https://github.com/thebrightspark/SparksHammers/wiki/Mjolnir)
 * [Powered Hammer](https://github.com/thebrightspark/SparksHammers/wiki/Powered-Hammer)
 
-###Blocks:
+### Blocks:
 * [Hammer Crafting Table](https://github.com/thebrightspark/SparksHammers/wiki/Hammer-Crafting-Table)
 
-###Misc:
+### Misc:
 * [Custom Tools Json File](https://github.com/thebrightspark/SparksHammers/wiki/Custom-Tools)
