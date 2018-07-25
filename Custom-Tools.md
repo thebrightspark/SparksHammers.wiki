@@ -12,8 +12,8 @@ Here's all the different material properties you can add, and what they mean:
 * **Enchantability**: The enchantability of the tools. Vanilla pickaxes: Wood is 15, Stone is 5, Iron is 14, Diamond is 10 and Gold is 22. (default = 0)
 * **TextureColour**: The colour to overlay on the grey-scale hammer head texture. (from v1.6.4+ this can be a hexadecimal colour prefixed with "0x")
 * **DependantOreDic**: An ore dictionary name of the material used in the tool head part of the crafting recipe.
-* **DependantStackId**: A specific string item ID to use as the tool head part of the crafting recipe.
-* **DependantStackMeta**: A specific integer item meta data to use alongside the DependantStackId to define a meta data for that item.
+* **DependantItemId**: A specific string item ID to use as the tool head part of the crafting recipe.
+* **DependantItemMeta**: A specific integer item meta data to use alongside the DependantItemId to define a meta data for that item.
 
 Note that a Dependant property MUST be used (it's needed to create the crafting recipe) and only either DependantOreDic or DependantStackId and DependantStackMeta need to be used. If both exist, DependantOreDic will take priority over the other. If using DependantStackId without DependantStackMeta, then the wildcard value will be used, and so any meta data value for that item can be used to craft the hammer.
 
