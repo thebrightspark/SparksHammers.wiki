@@ -16,3 +16,4 @@ This is where I will do my best to explain everything that my mod has to offer! 
 
 ### Misc:
 * [Custom Tools Json File](https://github.com/thebrightspark/SparksHammers/wiki/Custom-Tools)
+* [Mod Support](https://github.com/thebrightspark/SparksHammers/wiki/Mod-Support)
