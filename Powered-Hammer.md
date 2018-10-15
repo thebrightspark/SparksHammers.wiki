@@ -17,4 +17,4 @@ So for example, if I have a hammer that already has 1 Speed upgrade, the experie
 
 `2 * 5 = 10 levels`
 
-If you have at least one Size upgrade, then you can change the dig area size to larger than the default 3x3. Each upgrade will increase the radius by 1, so 1 upgrade will allow you to mine 5x5. Simply Shift + Right Click the hammer to change through the available dig sizes.
+If you have at least one Size upgrade, then you can change the dig area size to larger than the default 3x3. Each upgrade will increase the radius by 1, so 1 upgrade will allow you to mine 5x5 and 2 will allow 7x7. Simply Shift + Right Click the hammer to change through the available dig sizes.
