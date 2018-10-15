@@ -16,3 +16,5 @@ To upgrade the hammer, simply combine it with the hammer in an anvil. The experi
 So for example, if I have a hammer that already has 1 Speed upgrade, the experience cost to add another is:
 
 `2 * 5 = 10 levels`
+
+If you have at least one Size upgrade, then you can change the dig area size to larger than the default 3x3. Each upgrade will increase the radius by 1, so 1 upgrade will allow you to mine 5x5. Simply Shift + Right Click the hammer to change through the available dig sizes.
